@@ -207284,6 +207284,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1005659889961184404, guid: 8fd1602cde48bc5438aaf462103a2389, type: 3}
+      propertyPath: m_InnerSpotAngle
+      value: 75.346664
+      objectReference: {fileID: 0}
     - target: {fileID: 1759595528572040408, guid: 8fd1602cde48bc5438aaf462103a2389, type: 3}
       propertyPath: ownedEditableMesh
       value: 
@@ -298039,7 +298043,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1998154980919806133, guid: afad93d0b1db6c94c8a1a0deabec64f5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.73
+      value: 2.479
       objectReference: {fileID: 0}
     - target: {fileID: 1998154980919806133, guid: afad93d0b1db6c94c8a1a0deabec64f5, type: 3}
       propertyPath: m_LocalPosition.z
@@ -338144,6 +338148,10 @@ PrefabInstance:
       propertyPath: targetOffset.y
       value: -0.5
       objectReference: {fileID: 0}
+    - target: {fileID: 4895381179259434349, guid: 70f3584c710acc6478cdd686d4e559d0, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 4561d21754fef1744b7f38fc84ec4cc9, type: 2}
     - target: {fileID: 7268358716221117644, guid: 70f3584c710acc6478cdd686d4e559d0, type: 3}
       propertyPath: m_LocalPosition.x
       value: -61.79704
@@ -339098,9 +339106,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c8bca95f7c947b4db5fb152a0d693d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: com.cqf.urpvolumetricfog.runtime::VolumetricAdditionalLight
-  anisotropy: 0.25
-  scattering: 1
-  radius: 0.2
 --- !u!43 &1446928375
 Mesh:
   m_ObjectHideFlags: 8
@@ -393091,9 +393096,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c8bca95f7c947b4db5fb152a0d693d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: com.cqf.urpvolumetricfog.runtime::VolumetricAdditionalLight
-  anisotropy: 0.25
-  scattering: 1
-  radius: 0.2
 --- !u!114 &1482991535
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -395090,9 +395092,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c8bca95f7c947b4db5fb152a0d693d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: com.cqf.urpvolumetricfog.runtime::VolumetricAdditionalLight
-  anisotropy: 0.165
-  scattering: 1
-  radius: 0.2
 --- !u!4 &1525936544
 Transform:
   m_ObjectHideFlags: 0
@@ -397544,15 +397543,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9110589793019925362, guid: 44e132d41fe39c042a4dbdd03e6c09e3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -19.001
+      value: -20.465
       objectReference: {fileID: 0}
     - target: {fileID: 9110589793019925362, guid: 44e132d41fe39c042a4dbdd03e6c09e3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 6.434
+      value: 6.344
       objectReference: {fileID: 0}
     - target: {fileID: 9110589793019925362, guid: 44e132d41fe39c042a4dbdd03e6c09e3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 38.5
+      value: 38.691
       objectReference: {fileID: 0}
     - target: {fileID: 9110589793019925362, guid: 44e132d41fe39c042a4dbdd03e6c09e3, type: 3}
       propertyPath: m_LocalRotation.w
@@ -416803,6 +416802,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1039607410}
     m_Modifications:
+    - target: {fileID: 373760525548942424, guid: c2c163fdaa84c034c92f3433ae39818d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 4561d21754fef1744b7f38fc84ec4cc9, type: 2}
     - target: {fileID: 1528554034983280476, guid: c2c163fdaa84c034c92f3433ae39818d, type: 3}
       propertyPath: m_LocalPosition.x
       value: -23.74305
@@ -416963,9 +416966,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c8bca95f7c947b4db5fb152a0d693d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: com.cqf.urpvolumetricfog.runtime::VolumetricAdditionalLight
-  anisotropy: 0.25
-  scattering: 1
-  radius: 0.2
 --- !u!114 &1802237563
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -472796,9 +472796,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c8bca95f7c947b4db5fb152a0d693d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: com.cqf.urpvolumetricfog.runtime::VolumetricAdditionalLight
-  anisotropy: 0.165
-  scattering: 1
-  radius: 0.2
 --- !u!1001 &1954473766
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -481729,9 +481726,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c8bca95f7c947b4db5fb152a0d693d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: com.cqf.urpvolumetricfog.runtime::VolumetricAdditionalLight
-  anisotropy: 0.165
-  scattering: 1
-  radius: 0.2
 --- !u!1001 &2017170057
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -966614,6 +966608,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1039607410}
     m_Modifications:
+    - target: {fileID: 6305777980526827024, guid: 3a308f3a5805ef24c9ef3acc62b85300, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5ad9c77ce14a771459d1aa91f87f65ed, type: 2}
     - target: {fileID: 1507128390719022300, guid: 86d0777f123f95642af7cdcec2c62e70, type: 3}
       propertyPath: duration
       value: 15
@@ -966686,14 +966684,14 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -6.5373
       objectReference: {fileID: 0}
+    - target: {fileID: 5158317726062526438, guid: 86d0777f123f95642af7cdcec2c62e70, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 4561d21754fef1744b7f38fc84ec4cc9, type: 2}
     - target: {fileID: 8694052742989737156, guid: 86d0777f123f95642af7cdcec2c62e70, type: 3}
       propertyPath: m_Name
       value: Water_par
       objectReference: {fileID: 0}
-    - target: {fileID: 6305777980526827024, guid: 3a308f3a5805ef24c9ef3acc62b85300, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 5ad9c77ce14a771459d1aa91f87f65ed, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
