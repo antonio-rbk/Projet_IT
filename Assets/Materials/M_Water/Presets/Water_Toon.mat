@@ -50,6 +50,7 @@ Material:
     - _CausticsStrength: 1
     - _CausticsTiling: 0.5
     - _DepthDistance: 2.5
+    - _DepthOpacity: 3
     - _EdgeFade: 0.1
     - _FoamSpeed: 0.05
     - _FoamTiling: 0.4
@@ -60,7 +61,9 @@ Material:
     - _NormalSpeed: 0.05
     - _NormalStrength: 0.5
     - _NormalTiling: 0.15
+    - _Opacity: 0.75
     - _QualityTier: 1
+    - _RealisticLightingEnabled: 0
     - _ReceiveShadowsEnabled: 0
     - _ReflectionStrength: 0.5
     - _ReflectionsEnabled: 1
@@ -83,10 +86,10 @@ Material:
     - _WaveSpeed: 1
     - _WavesEnabled: 1
     m_Colors:
-    - _DeepColor: {r: 0.1, g: 0.35, b: 0.9, a: 1}
+    - _DeepColor: {r: 0.23018861, g: 0.1868191, b: 0.110751115, a: 1}
     - _FoamColor: {r: 1, g: 1, b: 1, a: 1}
-    - _HorizonColor: {r: 1, g: 1, b: 1, a: 0}
-    - _ShallowColor: {r: 0.4, g: 0.9, b: 1, a: 0.75}
+    - _HorizonColor: {r: 0.16981131, g: 0.09579921, b: 0.09579921, a: 0}
+    - _ShallowColor: {r: 0.22264141, g: 0.19651875, b: 0.11384115, a: 0.75}
     - _SpecularColor: {r: 1, g: 1, b: 1, a: 1}
     - _WaveA: {r: 1, g: 0, b: 0.2, a: 12}
     - _WaveB: {r: 0.6, g: 0.8, b: 0.15, a: 7}
