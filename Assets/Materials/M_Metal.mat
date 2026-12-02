@@ -21,8 +21,8 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: M_Metal
-  m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
-  m_Parent: {fileID: 2100000, guid: ccc0dca0b271a8647a38337e9fc68748, type: 2}
+  m_Shader: {fileID: -6465566751694194690, guid: 021d7308cab51d742925f1c905d95b31, type: 3}
+  m_Parent: {fileID: 2100000, guid: 91404a2778e3888479c7132739ff673c, type: 2}
   m_ModifiedSerializedProperties: 16
   m_ValidKeywords: []
   m_InvalidKeywords: []
@@ -30,21 +30,42 @@ Material:
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: 1994
-  stringTagMap:
-    RenderType: Opaque
+  stringTagMap: {}
   disabledShaderPasses:
   - MOTIONVECTORS
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
-    m_TexEnvs: []
+    m_TexEnvs:
+    - _Base_Albedo:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Base_Normal:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Metallic: 0
+    - _Base_Brightness_B: 1
+    - _Base_HeightOffset_B: 0
+    - _Base_HeightStr_B: 1
+    - _Base_Metalic_Scale: 1
+    - _Base_MetallicScale_B: 1
+    - _Base_NormalScale_B: 1
+    - _Base_Normal_Scale: 1
+    - _Base_Saturation: 1
+    - _Base_Saturation_B: 1
+    - _Base_SmoothnessScale_B: 1
+    - _Base_Smoothness_Scale: 1
+    - _Base_Tilling: 1
+    - _HeightAmplitude: 0
+    - _HeightSteps: 0
+    - _L1_MetallicScale_B: 1
+    - _L1_SmoothnessScale_B: 1
+    - _L1_Smoothness_Scale: 1
     - _QueueOffset: -6
-    - _Smoothness: 0.5
     m_Colors:
-    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Base_Tint: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
