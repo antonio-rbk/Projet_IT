@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 722631834199643731}
   - component: {fileID: 5565746383939936919}
   - component: {fileID: 5547872912060268423}
+  - component: {fileID: 5573508078595952522}
   m_Layer: 0
   m_Name: Spot Light_2
   m_TagString: Untagged
@@ -87,7 +88,7 @@ Light:
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1
-  m_ColorTemperature: 6570
+  m_ColorTemperature: 8630
   m_UseColorTemperature: 0
   m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
   m_UseBoundingSphereOverride: 0
@@ -127,6 +128,21 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!114 &5573508078595952522
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8981500899677982840}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c8bca95f7c947b4db5fb152a0d693d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: com.cqf.urpvolumetricfog.runtime::VolumetricAdditionalLight
+  anisotropy: 0.05
+  scattering: 0.1
+  radius: 0.2
 --- !u!1001 &2830306572011694513
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -136,20 +152,32 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5.38
+      value: 1.3400002
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 14.964
+      value: 15.08
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.301
+      value: -21.3
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
       propertyPath: m_LocalRotation.x
@@ -157,7 +185,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0
+      value: 0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
       propertyPath: m_LocalRotation.z
@@ -169,11 +197,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
+      value: 90
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8309102075296040863, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
       propertyPath: m_LocalPosition.x
