@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 5b86a46024146a24e9cd8970b61862b4
+guid: bdc6bcb84c42f0845a67a488cb4362fb
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -48,7 +48,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 300
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -175,226 +175,89 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: FallingFlore_0
+      name: DirtCorners_0
       rect:
         serializedVersion: 2
-        x: 815
-        y: 124
-        width: 196
-        height: 900
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
-      outline:
-      - - {x: 3, y: -410}
-        - {x: 11, y: -400}
-        - {x: 22, y: -351}
-        - {x: 25, y: -258}
-        - {x: 26, y: -197}
-        - {x: 19, y: -190}
-        - {x: 21, y: -96}
-        - {x: 28, y: -91}
-        - {x: 25, y: -74}
-        - {x: 17, y: -67}
-        - {x: 33, y: 13}
-        - {x: 19, y: 35}
-        - {x: 26, y: 53}
-        - {x: 18, y: 96}
-        - {x: 27, y: 113}
-        - {x: 17, y: 151}
-        - {x: 15, y: 192}
-        - {x: 35, y: 220}
-        - {x: 35, y: 265}
-        - {x: 45, y: 295}
-        - {x: 44, y: 348}
-        - {x: 51, y: 376}
-        - {x: 62, y: 436}
-        - {x: 62, y: 450}
-        - {x: -70, y: 450}
-        - {x: -70, y: 442}
-        - {x: -66, y: 418}
-        - {x: -48, y: 380}
-        - {x: -41, y: 368}
-        - {x: -58, y: 300}
-        - {x: -49, y: 261}
-        - {x: -60, y: 238}
-        - {x: -57, y: 184}
-        - {x: -48, y: 161}
-        - {x: -60, y: 127}
-        - {x: -57, y: 88}
-        - {x: -49, y: 52}
-        - {x: -60, y: 40}
-        - {x: -48, y: 3}
-        - {x: -56, y: -8}
-        - {x: -63, y: -71}
-        - {x: -70, y: -94}
-        - {x: -70, y: -102}
-        - {x: -50, y: -134}
-        - {x: -47, y: -181}
-        - {x: -36, y: -227}
-        - {x: -34, y: -274}
-        - {x: -33, y: -310}
-        - {x: -32, y: -338}
-        - {x: -17, y: -379}
-        - {x: -30, y: -385}
-        - {x: -31, y: -406}
-        - {x: -20, y: -411}
-        - {x: 1, y: -411}
+      outline: []
       physicsShape: []
-      tessellationDetail: 0.083
+      tessellationDetail: 0
       bones: []
-      spriteID: b75e91a810ee98a4c9abecaf8c445a36
-      internalID: -80422342
+      spriteID: 5296a35facbfc564cb89f824a93e35f7
+      internalID: -1200800147
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FallingFlore_1
+      name: DirtCorners_1
       rect:
         serializedVersion: 2
-        x: 349
-        y: 175
-        width: 427
-        height: 849
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
-      outline:
-      - - {x: 136.5, y: 52.5}
-        - {x: 134.5, y: 76.5}
-        - {x: 133.5, y: 160.5}
-        - {x: 205.5, y: 409.5}
-        - {x: 205.5, y: 424.5}
-        - {x: -169.5, y: 424.5}
-        - {x: -170.5, y: 423.5}
-        - {x: -171.5, y: 421.5}
-        - {x: -171.5, y: 417.5}
-        - {x: -161.5, y: 411.5}
-        - {x: -99.5, y: 395.5}
-        - {x: -77.5, y: 145.5}
-        - {x: -58.5, y: 118.5}
-        - {x: -19.5, y: 128.5}
-        - {x: -24.5, y: -153.5}
-        - {x: 69.5, y: -401.5}
-        - {x: 79.5, y: -410.5}
-        - {x: 102.5, y: -410.5}
-      - - {x: 133.5, y: 307.5}
-        - {x: 134.5, y: 313.5}
-        - {x: 132.5, y: 315.5}
-        - {x: 132.5, y: 317.5}
-        - {x: 134.5, y: 314.5}
-        - {x: 136.5, y: 313.5}
-        - {x: 136.5, y: 312.5}
-        - {x: 135.5, y: 311.5}
-        - {x: 136.5, y: 309.5}
-        - {x: 134, y: 307}
-      - - {x: 48.5, y: -71.5}
-        - {x: 46.5, y: -69.5}
-        - {x: 47.5, y: -68.5}
-        - {x: 49.5, y: -70.5}
-        - {x: 48.5, y: -73.5}
-      - - {x: 50.5, y: -113.5}
-        - {x: 50.5, y: -106.5}
-        - {x: 49.5, y: -103.5}
-        - {x: 46.5, y: -101.5}
-        - {x: 49.78572, y: -98.21428}
-        - {x: 51.5, y: -100.5}
-        - {x: 51.5, y: -114.5}
-      - - {x: 51.5, y: -117.5}
-        - {x: 51.5, y: -119.5}
-        - {x: 50.5, y: -118.5}
-      - - {x: 48.5, y: -125.5}
-        - {x: 49.5, y: -124.5}
-        - {x: 49.5, y: -126.5}
-      - - {x: 50.5, y: -129.5}
-        - {x: 50.5, y: -128.5}
-        - {x: 51.5, y: -129.5}
-      - - {x: 50.5, y: -79.5}
-        - {x: 46.5, y: -83.5}
-        - {x: 46.5, y: -83.83333}
-        - {x: 45.5, y: -82.5}
-        - {x: 48.5, y: -79.5}
-        - {x: 48.5, y: -75.5}
+      outline: []
       physicsShape: []
-      tessellationDetail: 0.025
+      tessellationDetail: 0
       bones: []
-      spriteID: ae9d3fa55d3fbe44ab5b69f7d4678e7e
-      internalID: -67031056
+      spriteID: 5260111bdb908034ab25bb35d9fb35fb
+      internalID: -64302589
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FallingFlore_2
+      name: DirtCorners_2
       rect:
         serializedVersion: 2
-        x: 210
-        y: 691
-        width: 128
-        height: 333
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
-      outline:
-      - - {x: 33, y: -17.5}
-        - {x: 42, y: 47.5}
-        - {x: 38, y: 134.5}
-        - {x: 64, y: 154.5}
-        - {x: 64, y: 166.5}
-        - {x: -63, y: 166.5}
-        - {x: -63, y: 96.5}
-        - {x: -56, y: 15.5}
-        - {x: -25, y: -161.5}
-        - {x: -1, y: -161.5}
+      outline: []
       physicsShape: []
-      tessellationDetail: 0.042
+      tessellationDetail: 0
       bones: []
-      spriteID: 19b3223ad03904d42bd8e190b5ae75f2
-      internalID: 2131313121
+      spriteID: 617802f1257015648aedadc5bff5d1b5
+      internalID: 1208616735
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: FallingFlore_3
+      name: DirtCorners_3
       rect:
         serializedVersion: 2
-        x: 46
-        y: 314
-        width: 146
-        height: 710
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 1, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
-      outline:
-      - - {x: 36, y: -342}
-        - {x: 37, y: -159}
-        - {x: 37, y: 55}
-        - {x: 60, y: 142}
-        - {x: 62, y: 318}
-        - {x: 66, y: 338}
-        - {x: 66, y: 355}
-        - {x: -63, y: 355}
-        - {x: -66, y: 348}
-        - {x: -66, y: 312}
-        - {x: -28, y: 226}
-        - {x: -32, y: 144}
-        - {x: -6, y: 132}
-        - {x: -16, y: -8}
-        - {x: -7, y: -261}
-        - {x: -5, y: -343}
-        - {x: -3, y: -353}
-        - {x: 27, y: -353}
+      outline: []
       physicsShape: []
-      tessellationDetail: 0.033
+      tessellationDetail: 0
       bones: []
-      spriteID: 67e11defae787434a9759737199123bf
-      internalID: 254292887
+      spriteID: f68922214b22bae469449940bdff1487
+      internalID: -1327444286
       vertices: []
       indices: 
       edges: []
@@ -403,7 +266,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 28e24c0fd82e449479e557ad7f83ef83
+    spriteID: 7b566f042da17a746b94bb4213974bef
     internalID: 0
     vertices: []
     indices: 
@@ -413,10 +276,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      FallingFlore_0: -80422342
-      FallingFlore_1: -67031056
-      FallingFlore_2: 2131313121
-      FallingFlore_3: 254292887
+      DirtCorners_0: -1200800147
+      DirtCorners_1: -64302589
+      DirtCorners_2: 1208616735
+      DirtCorners_3: -1327444286
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
