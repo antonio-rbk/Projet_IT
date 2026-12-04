@@ -88,9 +88,18 @@
                     "initialStateCheck": false
                 },
                 {
-                    "name": "Clue",
+                    "name": "ForcedDeath",
                     "type": "Button",
                     "id": "76f8ae40-8a50-4c05-8946-ade485850e5d",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "DevMode",
+                    "type": "Button",
+                    "id": "4d83b90f-3226-4fd0-8dba-fd24b43dd7bd",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -368,7 +377,7 @@
                     "path": "<Keyboard>/o",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";KeyboardMouse",
                     "action": "Respawn",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -379,8 +388,19 @@
                     "path": "<Keyboard>/k",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
-                    "action": "Clue",
+                    "groups": ";KeyboardMouse",
+                    "action": "ForcedDeath",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "2e7ad5b1-39b2-4aed-9304-a38bc18c0e23",
+                    "path": "<Keyboard>/l",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";KeyboardMouse",
+                    "action": "DevMode",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
