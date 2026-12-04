@@ -74,38 +74,16 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: aeb15713691e23145b98e6756bc1bbd2, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 2461837635144825418}
+      addedObject: {fileID: 3927300837188726868}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: aeb15713691e23145b98e6756bc1bbd2, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 3927300837188726868}
+      addedObject: {fileID: -3992332516241626148}
   m_SourcePrefab: {fileID: 100100000, guid: aeb15713691e23145b98e6756bc1bbd2, type: 3}
 --- !u!1 &294365669550725719 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: aeb15713691e23145b98e6756bc1bbd2, type: 3}
   m_PrefabInstance: {fileID: 636315784492689158}
   m_PrefabAsset: {fileID: 0}
---- !u!64 &2461837635144825418
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 294365669550725719}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 0}
 --- !u!114 &3927300837188726868
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -838,3 +816,25 @@ MonoBehaviour:
   ownedEditableMesh: {fileID: 0}
   generatedSolidWall: 0
   generatedInteriorSubmeshes: []
+--- !u!64 &-3992332516241626148
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 294365669550725719}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4907570921001773966, guid: aeb15713691e23145b98e6756bc1bbd2, type: 3}
