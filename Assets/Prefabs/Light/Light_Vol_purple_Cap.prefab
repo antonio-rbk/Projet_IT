@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &2321883952262914548
+--- !u!1 &8273385590790531267
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,44 +8,44 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 7821516930869426358}
-  - component: {fileID: 4186913829612925255}
-  - component: {fileID: 8063119681633278115}
-  - component: {fileID: 4070718167639991130}
+  - component: {fileID: 5109106983328524821}
+  - component: {fileID: 1847792827681259406}
+  - component: {fileID: 1684682515346072105}
+  - component: {fileID: 6518258790053236186}
   m_Layer: 0
-  m_Name: Light_Vol_purple_Cap
+  m_Name: Light_Vol_Purple_Cap
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &7821516930869426358
+--- !u!4 &5109106983328524821
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2321883952262914548}
+  m_GameObject: {fileID: 8273385590790531267}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.6818763, y: -0, z: -0, w: 0.73146755}
-  m_LocalPosition: {x: -53.299, y: 5.978, z: -31.185}
-  m_LocalScale: {x: 0.01, y: 0.01, z: 0.01}
+  m_LocalRotation: {x: 0.6818771, y: 0, z: 0, w: 0.7314668}
+  m_LocalPosition: {x: -48.18, y: 9.881, z: -11.323}
+  m_LocalScale: {x: 0.01, y: 0.010000001, z: 0.010000001}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 85.981, y: 0, z: 0}
---- !u!108 &4186913829612925255
+--- !u!108 &1847792827681259406
 Light:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2321883952262914548}
+  m_GameObject: {fileID: 8273385590790531267}
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 0.7040275, g: 0.6627451, b: 0.8784314, a: 1}
-  m_Intensity: 2.22
+  m_Color: {r: 0.46986488, g: 0.42386082, b: 0.7075472, a: 1}
+  m_Intensity: 8.69
   m_Range: 4.31
   m_SpotAngle: 138.32104
   m_InnerSpotAngle: 1.2091582
@@ -99,13 +99,13 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
---- !u!114 &8063119681633278115
+--- !u!114 &1684682515346072105
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2321883952262914548}
+  m_GameObject: {fileID: 8273385590790531267}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
@@ -128,18 +128,18 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
---- !u!114 &4070718167639991130
+--- !u!114 &6518258790053236186
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2321883952262914548}
+  m_GameObject: {fileID: 8273385590790531267}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5c8bca95f7c947b4db5fb152a0d693d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: com.cqf.urpvolumetricfog.runtime::VolumetricAdditionalLight
   anisotropy: -0.46
-  scattering: 1.9
+  scattering: 0.7
   radius: 0.093
