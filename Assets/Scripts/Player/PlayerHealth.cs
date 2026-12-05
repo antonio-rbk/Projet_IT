@@ -28,24 +28,13 @@ public class PlayerHealth : MonoBehaviour
     private static bool _isDead;
     private static string _currentState = "default";
     
-    // On récupère ici le profil de global volume qu'on veut au démarrage
-    [Header("Global Volume par défault")]
-    public VolumeProfile defaultGlobalVolumeProfile;
-    
     // Le texte qui s'affiche quand on peut respawn (pour l'instant j'essaie de faire en sorte
     // qu'il s'affiche quand on appuie sur O.
     [Header("Bouton de Respawn")]
     public TextMeshProUGUI buttonRespawn;
 
-    [Header("Canvas d'indice")]
-    public GridLayoutGroup uiIndice;
-    public Image indiceE;
-    public Image indiceX;
-    public Image indiceI;
-    public Image indiceT;
     // Variables pour être sûr que l'input est toggle ou non etc.
-    private bool _uiClueEnabled;
-    private bool _toucheCluePressed;
+    private bool _toucheMortPressed;
     
     //Tout ça je l'ai implémenté au cas où c'est nécessaire pour les inputs.
     [Header("Input System (New Input System)")]
@@ -56,28 +45,33 @@ public class PlayerHealth : MonoBehaviour
     private CharacterController _controller;
     private StarterAssetsInputs _input;
     private InputAction _respawn;
-    private InputAction _clue;
+    private InputAction _mort;
+    private InputAction _devMode;
 
     private bool _startDone = false;
     //-
      // Dans le Start je définit les fonctions par défaut et j'applique le global volume et l'état par défaut.
     void Start()
     {
-        _toucheCluePressed = false;
-        uiIndice.GetComponent<CanvasGroup>().alpha = 0;
+        _toucheMortPressed = false;
         buttonRespawn.GetComponent<TextMeshProUGUI>().enabled = false;
-        if (_playerInputComponent == null)
+        if (!_playerInputComponent)
             _playerInputComponent = FindFirstObjectByType<PlayerInput>();
-
         // on bind les touches aux variables des actions.
-        if (_playerInputComponent != null)
-        {
+        if (_playerInputComponent){
             _respawn = _playerInputComponent.actions.FindAction("Respawn");
-            if (_respawn == null)
+            if (_respawn == null){
                 Debug.Log("l'action respawn n'existe pas");
-            _clue = _playerInputComponent.actions.FindAction("Clue");
-            if (_clue == null)
+            }
+            _mort = _playerInputComponent.actions.FindAction("ForcedDeath");
+            if (_mort == null){
                 Debug.Log("l'action clue n'existe pas");
+            }
+            _devMode =  _playerInputComponent.actions.FindAction("DevMode");
+            if (_devMode == null)
+            {
+                Debug.Log("l'action DevMode n'existe pas");
+            }
         }
         _controller = GetComponent<CharacterController>();
         _input = GetComponent<StarterAssetsInputs>();
@@ -88,7 +82,6 @@ public class PlayerHealth : MonoBehaviour
         _halfLife = _tempHealth / 2;
         _quarterLife = _tempHealth / 4;
         _startDone = true;
-        ApplyGlobalVolume(defaultGlobalVolumeProfile);
         ApplyState("default");
         Console.WriteLine("Vie du joueur: " + health);
         Debug.Log("Start");
@@ -109,7 +102,7 @@ public class PlayerHealth : MonoBehaviour
             Debug.Log("UI mort: lancement");
             PlayerDeath();
         }
-        else if (_tempHealth <= 0 && _isDead)
+        else if (_isDead)
         {
             if (_respawn.IsPressed())
             {
@@ -117,17 +110,17 @@ public class PlayerHealth : MonoBehaviour
             }
         }
         //Debug.Log("Update");
-        lifeText.text = _tempHealth.ToString();
+        lifeText.text = "Vie : " + _tempHealth.ToString();
 
-        if (_clue.IsPressed())
+        if (_mort.IsPressed())
         {
-                ToggleClue();
-                _toucheCluePressed = true;
+                PlayerDeath();
+                _toucheMortPressed = true;
                 Debug.Log("touche est pressée");
         }
         else
         {
-            _toucheCluePressed = false;
+            _toucheMortPressed = false;
             //Debug.Log("touche est plus pressée");
         }
     }
@@ -204,8 +197,8 @@ public class PlayerHealth : MonoBehaviour
     // la ligne -> buttonRespawn.enabled = true; <- était là pour quand je retirais -> Relaunch() <- pour vérifier si le bouton s'affichait bien.
     public void PlayerDeath()
     {
-        _isDead = true;
         buttonRespawn.GetComponent<TextMeshProUGUI>().enabled = true;
+        _isDead = true;
         Debug.Log("Mort");
     }
 
@@ -223,47 +216,5 @@ public class PlayerHealth : MonoBehaviour
         var volume = FindAnyObjectByType<Volume>();
         volume.GetComponent<Volume>().profile = profile;
         Debug.Log(volume.gameObject.GetComponent<Volume>().profile.name);
-    }
-    
-    // La fonction que j'essaie de faire fonctionner en appuyant sur le "o" de mon clavier.
-    // Fait apparaitre le texte "Respawn" à l'écran.
-    public void ToggleClue()
-    {
-        if (_uiClueEnabled  && _toucheCluePressed == false)
-        {
-            uiIndice.GetComponent<CanvasGroup>().alpha = 1;
-            _uiClueEnabled = false;
-            Debug.Log("indice pas visible");
-        }
-        else if (_uiClueEnabled == false && _toucheCluePressed == false)
-        {
-            uiIndice.GetComponent<CanvasGroup>().alpha = 0;
-            _uiClueEnabled = true;
-            Debug.Log("indice visible");
-        }
-    }
-    
-    public void CollectClue(string clue)
-    {
-        if (clue == "E")
-        {
-            indiceE.enabled = true;
-        }
-        else if (clue == "E")
-        {
-            indiceX.enabled = true;
-        }
-        else if (clue == "E")
-        {
-            indiceI.enabled = true;
-        }
-        else if (clue == "E")
-        {
-            indiceT.enabled = true;
-        }
-        else
-        {
-            Debug.Log(clue + " n'est pas un indice valide!");
-        }
     }
 }
