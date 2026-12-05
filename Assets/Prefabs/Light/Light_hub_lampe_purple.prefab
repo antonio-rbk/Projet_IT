@@ -27,7 +27,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3519574780108993241}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.65201515, y: 0.62323636, z: 0.19955878, w: 0.38292164}
+  m_LocalRotation: {x: 0.6520138, y: 0.6232365, z: 0.19955812, w: 0.3829241}
   m_LocalPosition: {x: -31.755714, y: 10.354, z: 1.9405003}
   m_LocalScale: {x: 0.01, y: 0.010000001, z: 0.010000001}
   m_ConstrainProportionsScale: 0
@@ -45,7 +45,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 0.8792453, g: 0.8373323, b: 0.6619224, a: 1}
+  m_Color: {r: 0.56013423, g: 0.51739943, b: 0.7264151, a: 1}
   m_Intensity: 23.1
   m_Range: 4.31
   m_SpotAngle: 138.32104
@@ -203,6 +203,18 @@ PrefabInstance:
     - target: {fileID: 3552874255258227611, guid: 8b71b5e0c2870114aa07a6714e748246, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6180213849503093541, guid: 8b71b5e0c2870114aa07a6714e748246, type: 3}
+      propertyPath: m_Color.b
+      value: 0.7264151
+      objectReference: {fileID: 0}
+    - target: {fileID: 6180213849503093541, guid: 8b71b5e0c2870114aa07a6714e748246, type: 3}
+      propertyPath: m_Color.g
+      value: 0.51739943
+      objectReference: {fileID: 0}
+    - target: {fileID: 6180213849503093541, guid: 8b71b5e0c2870114aa07a6714e748246, type: 3}
+      propertyPath: m_Color.r
+      value: 0.56013423
       objectReference: {fileID: 0}
     - target: {fileID: 6180213849503093541, guid: 8b71b5e0c2870114aa07a6714e748246, type: 3}
       propertyPath: m_Intensity
