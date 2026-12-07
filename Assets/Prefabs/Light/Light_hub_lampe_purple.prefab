@@ -29,7 +29,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.6520138, y: 0.6232365, z: 0.19955812, w: 0.3829241}
   m_LocalPosition: {x: -31.755714, y: 10.354, z: 1.9405003}
-  m_LocalScale: {x: 0.01, y: 0.010000001, z: 0.010000001}
+  m_LocalScale: {x: 0.01, y: 0.010000002, z: 0.010000002}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5825472556953501721}
@@ -45,7 +45,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 0.56013423, g: 0.51739943, b: 0.7264151, a: 1}
+  m_Color: {r: 0.7549395, g: 0.8207547, b: 0.7983135, a: 1}
   m_Intensity: 23.1
   m_Range: 4.31
   m_SpotAngle: 138.32104
@@ -89,8 +89,8 @@ Light:
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1
-  m_ColorTemperature: 6570
-  m_UseColorTemperature: 0
+  m_ColorTemperature: 3166
+  m_UseColorTemperature: 1
   m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
@@ -206,19 +206,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6180213849503093541, guid: 8b71b5e0c2870114aa07a6714e748246, type: 3}
       propertyPath: m_Color.b
-      value: 0.7264151
+      value: 0.8067295
       objectReference: {fileID: 0}
     - target: {fileID: 6180213849503093541, guid: 8b71b5e0c2870114aa07a6714e748246, type: 3}
       propertyPath: m_Color.g
-      value: 0.51739943
+      value: 0.8301887
       objectReference: {fileID: 0}
     - target: {fileID: 6180213849503093541, guid: 8b71b5e0c2870114aa07a6714e748246, type: 3}
       propertyPath: m_Color.r
-      value: 0.56013423
+      value: 0.7714489
       objectReference: {fileID: 0}
     - target: {fileID: 6180213849503093541, guid: 8b71b5e0c2870114aa07a6714e748246, type: 3}
       propertyPath: m_Intensity
       value: 33.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 6180213849503093541, guid: 8b71b5e0c2870114aa07a6714e748246, type: 3}
+      propertyPath: m_ColorTemperature
+      value: 4047
+      objectReference: {fileID: 0}
+    - target: {fileID: 6180213849503093541, guid: 8b71b5e0c2870114aa07a6714e748246, type: 3}
+      propertyPath: m_UseColorTemperature
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6553969607791475945, guid: 8b71b5e0c2870114aa07a6714e748246, type: 3}
       propertyPath: m_Name
