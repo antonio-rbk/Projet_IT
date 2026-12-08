@@ -337910,7 +337910,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6042493528372333598, guid: 8af6db84c491f504995fe0f3ba01166f, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6042493528372333598, guid: 8af6db84c491f504995fe0f3ba01166f, type: 3}
       propertyPath: m_LocalRotation.y
@@ -337918,7 +337918,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6042493528372333598, guid: 8af6db84c491f504995fe0f3ba01166f, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6042493528372333598, guid: 8af6db84c491f504995fe0f3ba01166f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -398312,10 +398312,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 190202536}
     m_Modifications:
-    - target: {fileID: 7451682495457657457, guid: c07cf5302e8dd3044ab452644a05466b, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 8.131
-      objectReference: {fileID: 0}
     - target: {fileID: 2275708066037730803, guid: 4e9448682dd1fc34dae42b036a7dbfd8, type: 3}
       propertyPath: m_Name
       value: lampe_plafond_Purple
@@ -398359,6 +398355,10 @@ PrefabInstance:
     - target: {fileID: 7189482619697126488, guid: 4e9448682dd1fc34dae42b036a7dbfd8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7451682495457657457, guid: c07cf5302e8dd3044ab452644a05466b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 8.131
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -472668,14 +472668,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1659154622}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: -0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: -67.061, y: 13.683, z: -12}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -65.274, y: 13.683, z: -12}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 374455776}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -90}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1659530179
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -666327,6 +666327,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1039607410}
     m_Modifications:
+    - target: {fileID: 6305777980526827024, guid: 3a308f3a5805ef24c9ef3acc62b85300, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5ad9c77ce14a771459d1aa91f87f65ed, type: 2}
     - target: {fileID: 1507128390719022300, guid: 86d0777f123f95642af7cdcec2c62e70, type: 3}
       propertyPath: duration
       value: 15
@@ -666407,10 +666411,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_par
       objectReference: {fileID: 0}
-    - target: {fileID: 6305777980526827024, guid: 3a308f3a5805ef24c9ef3acc62b85300, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 5ad9c77ce14a771459d1aa91f87f65ed, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
