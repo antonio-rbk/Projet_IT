@@ -10035,8 +10035,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 34.902077, y: 45.021206, z: 55.8}
-  m_Center: {x: 10.085163, y: 23.721342, z: -35.8}
+  m_Size: {x: 34.902077, y: 45.021206, z: 32.87747}
+  m_Center: {x: 10.085163, y: 23.721342, z: -24.338736}
 --- !u!114 &81971456
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -218756,6 +218756,66 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &548506491
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 548506493}
+  - component: {fileID: 548506492}
+  m_Layer: 0
+  m_Name: Caustics_Room_06
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &548506492
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 548506491}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0777d029ed3dffa4692f417d4aba19ca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.DecalProjector
+  m_Material: {fileID: -876546973899608171, guid: e5100c085fa920148b50addc24b8a2c0, type: 3}
+  m_DrawDistance: 1000
+  m_FadeScale: 0.9
+  m_StartAngleFade: 180
+  m_EndAngleFade: 180
+  m_UVScale: {x: 45.983826, y: 3.780974}
+  m_UVBias: {x: 37.41835, y: -3.6666508}
+  m_RenderingLayerMask:
+    serializedVersion: 0
+    m_Bits: 9
+  m_ScaleMode: 0
+  m_Offset: {x: 59.910263, y: -2.2761638, z: -47.343456}
+  m_Size: {x: 45.983826, y: 3.780974, z: 30.824486}
+  m_FadeFactor: 1
+  version: 1
+  m_DecalLayerMask: 1
+--- !u!4 &548506493
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 548506491}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -14.345, y: 6.654, z: 30.529}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!43 &548955764
 Mesh:
   m_ObjectHideFlags: 0
@@ -350995,6 +351055,66 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: be5610b334543d94b99c2b0b9df32605, type: 3}
   m_PrefabInstance: {fileID: 1049104192}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1049836451
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1049836453}
+  - component: {fileID: 1049836452}
+  m_Layer: 0
+  m_Name: Caustics_Room_05
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1049836452
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1049836451}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0777d029ed3dffa4692f417d4aba19ca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.DecalProjector
+  m_Material: {fileID: -876546973899608171, guid: e5100c085fa920148b50addc24b8a2c0, type: 3}
+  m_DrawDistance: 1000
+  m_FadeScale: 0.9
+  m_StartAngleFade: 180
+  m_EndAngleFade: 180
+  m_UVScale: {x: 25.059341, y: 7.118732}
+  m_UVBias: {x: 5.5633087, y: 0.5657687}
+  m_RenderingLayerMask:
+    serializedVersion: 0
+    m_Bits: 9
+  m_ScaleMode: 0
+  m_Offset: {x: 17.59298, y: 3.6251347, z: -0.9921913}
+  m_Size: {x: 25.059341, y: 7.118732, z: 60.487747}
+  m_FadeFactor: 1
+  version: 1
+  m_DecalLayerMask: 1
+--- !u!4 &1049836453
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1049836451}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -14.345, y: 6.654, z: 30.529}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1049888133
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -364805,8 +364925,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 79.45503, y: 11.353378, z: 88.44533}
-  m_Center: {x: 67.26752, y: 6.887431, z: -2.8064117}
+  m_Size: {x: 31.311056, y: 11.353378, z: 8.567036}
+  m_Center: {x: 43.624554, y: 6.887431, z: -25.695913}
 --- !u!114 &1140937582
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -490135,14 +490255,14 @@ MonoBehaviour:
   m_FadeScale: 0.9
   m_StartAngleFade: 180
   m_EndAngleFade: 180
-  m_UVScale: {x: 77.20501, y: 15.631554}
-  m_UVBias: {x: 5.5633087, y: -7.947053}
+  m_UVScale: {x: 46.76985, y: 6.2048697}
+  m_UVBias: {x: 36.84664, y: -3.6666508}
   m_RenderingLayerMask:
     serializedVersion: 0
     m_Bits: 9
   m_ScaleMode: 0
-  m_Offset: {x: 43.665813, y: -0.63127613, z: -16.761368}
-  m_Size: {x: 77.20501, y: 15.631554, z: 92.02596}
+  m_Offset: {x: 59.731567, y: -1.0642159, z: -18.543194}
+  m_Size: {x: 46.76985, y: 6.2048697, z: 26.175232}
   m_FadeFactor: 1
   version: 1
   m_DecalLayerMask: 1
@@ -493017,6 +493137,66 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3097061024889883745, guid: f8675363d9a0edf428c5cf76615b0789, type: 3}
   m_PrefabInstance: {fileID: 1810059354}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1810466713
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1810466715}
+  - component: {fileID: 1810466714}
+  m_Layer: 0
+  m_Name: Caustics_Room_07
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1810466714
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1810466713}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0777d029ed3dffa4692f417d4aba19ca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.DecalProjector
+  m_Material: {fileID: -876546973899608171, guid: e5100c085fa920148b50addc24b8a2c0, type: 3}
+  m_DrawDistance: 1000
+  m_FadeScale: 0.9
+  m_StartAngleFade: 180
+  m_EndAngleFade: 180
+  m_UVScale: {x: 31.6515, y: 9.889214}
+  m_UVBias: {x: 6.0868835, y: -3.6062508}
+  m_RenderingLayerMask:
+    serializedVersion: 0
+    m_Bits: 9
+  m_ScaleMode: 0
+  m_Offset: {x: 21.412634, y: 0.838356, z: -38.94526}
+  m_Size: {x: 31.6515, y: 9.889214, z: 15.162933}
+  m_FadeFactor: 1
+  version: 1
+  m_DecalLayerMask: 1
+--- !u!4 &1810466715
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1810466713}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -14.345, y: 6.654, z: 30.529}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1812398734 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6147362243868168028, guid: b2504c78c0f8fdb43a4e5f6256323416, type: 3}
@@ -737005,6 +737185,9 @@ SceneRoots:
   - {fileID: 1831013038}
   - {fileID: 208911229}
   - {fileID: 1775488047}
+  - {fileID: 548506493}
+  - {fileID: 1810466715}
+  - {fileID: 1049836453}
   - {fileID: 113205463}
   - {fileID: 282019204}
   - {fileID: 1316280595}
