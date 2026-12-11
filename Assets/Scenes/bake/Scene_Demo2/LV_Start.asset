@@ -24,7 +24,7 @@ MonoBehaviour:
     m_Value: 1.24
   scatter:
     m_OverrideState: 1
-    m_Value: 0.597
+    m_Value: 0.697
   clamp:
     m_OverrideState: 0
     m_Value: 65472
@@ -65,29 +65,9 @@ MonoBehaviour:
   components:
   - {fileID: 3187275261796007398}
   - {fileID: -1533421042733862581}
-  - {fileID: 905556378183949200}
   - {fileID: 1380718911323135578}
   - {fileID: 2498680610781530594}
   - {fileID: 1671767016679125813}
---- !u!114 &905556378183949200
-MonoBehaviour:
-  m_ObjectHideFlags: 3
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fb60a22f311433c4c962b888d1393f88, type: 3}
-  m_Name: PaniniProjection
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.PaniniProjection
-  active: 1
-  distance:
-    m_OverrideState: 0
-    m_Value: 0
-  cropToFit:
-    m_OverrideState: 0
-    m_Value: 1
 --- !u!114 &1380718911323135578
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -106,7 +86,7 @@ MonoBehaviour:
     m_Value: 0
   contrast:
     m_OverrideState: 1
-    m_Value: 18
+    m_Value: 4
   colorFilter:
     m_OverrideState: 1
     m_Value: {r: 0.8498889, g: 0.9245283, b: 0.8329477, a: 1}
@@ -165,22 +145,22 @@ MonoBehaviour:
     m_Value: 50
   enableGround:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 1
   groundHeight:
     m_OverrideState: 0
-    m_Value: 0
+    m_Value: 2.54
   density:
     m_OverrideState: 1
-    m_Value: 0.19
+    m_Value: 0.128
   attenuationDistance:
     m_OverrideState: 1
-    m_Value: 3.21
+    m_Value: 4.01
   enableAPVContribution:
-    m_OverrideState: 1
-    m_Value: 0
-  APVContributionWeight:
     m_OverrideState: 0
     m_Value: 1
+  APVContributionWeight:
+    m_OverrideState: 0
+    m_Value: 0.134
   enableMainLightContribution:
     m_OverrideState: 1
     m_Value: 1
@@ -188,8 +168,8 @@ MonoBehaviour:
     m_OverrideState: 1
     m_Value: 0.4
   scattering:
-    m_OverrideState: 0
-    m_Value: 0.15
+    m_OverrideState: 1
+    m_Value: 1
   tint:
     m_OverrideState: 0
     m_Value: {r: 1, g: 1, b: 1, a: 1}
@@ -197,11 +177,11 @@ MonoBehaviour:
     m_OverrideState: 1
     m_Value: 1
   maxSteps:
-    m_OverrideState: 0
-    m_Value: 128
+    m_OverrideState: 1
+    m_Value: 229
   blurIterations:
-    m_OverrideState: 0
-    m_Value: 2
+    m_OverrideState: 1
+    m_Value: 1
   enabled:
     m_OverrideState: 1
     m_Value: 1
