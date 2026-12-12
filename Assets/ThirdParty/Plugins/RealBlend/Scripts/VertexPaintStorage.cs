@@ -825,7 +825,7 @@ namespace RealBlend
         private Mesh EnsureRuntimeColorMesh(MeshFilter filter)
         {
             Mesh source = filter != null ? filter.sharedMesh : null;
-            if (source == null)
+            if (source == null || !source.isReadable)
                 return null;
 
             if (_ownsRuntimeMesh && _runtimeMesh == source)
