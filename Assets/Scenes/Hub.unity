@@ -358798,6 +358798,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 860736747770278874, guid: afad93d0b1db6c94c8a1a0deabec64f5, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: ccc0dca0b271a8647a38337e9fc68748, type: 2}
     - target: {fileID: 1220774509428560399, guid: afad93d0b1db6c94c8a1a0deabec64f5, type: 3}
       propertyPath: m_Name
       value: MM_Props_Key_1
@@ -738600,6 +738604,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 860736747770278874, guid: afad93d0b1db6c94c8a1a0deabec64f5, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: ccc0dca0b271a8647a38337e9fc68748, type: 2}
     - target: {fileID: 1220774509428560399, guid: afad93d0b1db6c94c8a1a0deabec64f5, type: 3}
       propertyPath: m_Name
       value: MM_Props_Key
@@ -738763,6 +738771,7 @@ GameObject:
   - component: {fileID: 6153193821007241489}
   - component: {fileID: 538656377688364434}
   - component: {fileID: 4627267812113991839}
+  - component: {fileID: 9043589918287522097}
   m_Layer: 0
   m_Name: Circle
   m_TagString: Untagged
@@ -738770,6 +738779,18 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!114 &9043589918287522097
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9043589918287522096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb6f38e3abe9c514585b6a8720d353ae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LabyDeathManager
 --- !u!1001 &9070926814051914205
 PrefabInstance:
   m_ObjectHideFlags: 0
