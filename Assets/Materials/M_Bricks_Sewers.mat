@@ -61,27 +61,27 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Layer1_Albedo:
-        m_Texture: {fileID: 2800000, guid: d9f35aa40ad959242bbadefb2475dff4, type: 3}
+        m_Texture: {fileID: 2800000, guid: 5f3ea5ee61d1c4140b9c031058bf9698, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Layer1_MaskMap:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: b82b063d23ab5fd489fe52e9bd97c0b3, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Layer1_Normal:
-        m_Texture: {fileID: 2800000, guid: d2833e6b5c2533f429ef49690f52faa9, type: 3}
+        m_Texture: {fileID: 2800000, guid: 64c8344df42b48349ad49186399f4fe3, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Layer2_Albedo:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: bce27a610d334084ab881406669d5be5, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Layer2_MaskMap:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: f77528f4a3a7e814988191b6ec21fa03, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Layer2_Normal:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: 64c8344df42b48349ad49186399f4fe3, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
@@ -102,6 +102,26 @@ Material:
         m_Offset: {x: 0, y: 0}
     - _SpecGlossMap:
         m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _T_L2_Metallic:
+        m_Texture: {fileID: 2800000, guid: 8fc4a397f3057b84aa47704195ff664c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _T_L2_Roughness:
+        m_Texture: {fileID: 2800000, guid: 97f0f3e031cefa949930507c33c79291, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _T_Layer1_Metalic:
+        m_Texture: {fileID: 2800000, guid: 8fc4a397f3057b84aa47704195ff664c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _T_Layer1_Metallic:
+        m_Texture: {fileID: 2800000, guid: 8fc4a397f3057b84aa47704195ff664c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _T_Layer1_Roughness:
+        m_Texture: {fileID: 2800000, guid: 97f0f3e031cefa949930507c33c79291, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _WetnessMask:
@@ -160,7 +180,7 @@ Material:
     - _HeightAmplitude: 0
     - _HeightSteps: 0
     - _L1_AO_Power: 1
-    - _L1_Brightness: 0.87
+    - _L1_Brightness: 2.79
     - _L1_Brightness_B: 1
     - _L1_HeightAmplitude: 0
     - _L1_HeightOffset_B: 0
@@ -169,14 +189,14 @@ Material:
     - _L1_Metalic_Scale: 0
     - _L1_MetallicScale_B: 1
     - _L1_NormalScale_B: 1
-    - _L1_Normal_Scale: 6
+    - _L1_Normal_Scale: 5.43
     - _L1_Overlay_Offset: 0
     - _L1_Overlay_Strength: 1
     - _L1_Saturation_B: 1
     - _L1_SmoothnessScale_B: 1
-    - _L1_Smoothness_Scale: 0.02
+    - _L1_Smoothness_Scale: 1.15
     - _L2_AO_Power: 1
-    - _L2_Brightness: 1
+    - _L2_Brightness: 0.93
     - _L2_Brightness_B: 1
     - _L2_HeightAmplitude: 0
     - _L2_HeightOffset_B: 0
@@ -185,22 +205,22 @@ Material:
     - _L2_Metalic_Scale: 1
     - _L2_MetallicScale_B: 1
     - _L2_NormalScale_B: 1
-    - _L2_Normal_Scale: 1
+    - _L2_Normal_Scale: 8.09
     - _L2_Overlay_Offset: 0
     - _L2_Overlay_Strength: 1
     - _L2_Saturation_B: 1
     - _L2_SmoothnessScale_B: 1
-    - _L2_Smoothness_Scale: 1
-    - _Layer1_Blend: 0.42
+    - _L2_Smoothness_Scale: 1.25
+    - _Layer1_Blend: 26.4
     - _Layer1_Contrast: 0.53
-    - _Layer1_Opacity: 0.62
+    - _Layer1_Opacity: 1.01
     - _Layer1_Saturation: 1
-    - _Layer1_Tilling: 0.09
+    - _Layer1_Tilling: 0.72
     - _Layer2_Blend: 3
     - _Layer2_Contrast: 2
-    - _Layer2_Opacity: 1
+    - _Layer2_Opacity: 0.92
     - _Layer2_Saturation: 1
-    - _Layer2_Tilling: 1
+    - _Layer2_Tilling: -0.58
     - _Max_POM_Distance: 20
     - _Metallic: 0
     - _Min_POM_Distance: 5
