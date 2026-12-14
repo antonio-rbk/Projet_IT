@@ -14,7 +14,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &7189482619697126488
 Transform:
@@ -88,9 +88,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -6208148737613935578, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: -4987241473761569381, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: -168051006817133204, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
       propertyPath: m_Name
       value: lampe_plafond
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3792893272498977466, guid: 7790df474a8ecd6478d18aa08c16789c, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
