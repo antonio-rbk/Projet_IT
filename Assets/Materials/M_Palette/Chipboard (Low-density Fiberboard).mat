@@ -62,10 +62,14 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Diffuse:
-        m_Texture: {fileID: 2800000, guid: e8063cce85c2fb84084911a9ea49ad6e, type: 3}
+        m_Texture: {fileID: 2800000, guid: 6b4e936fbc3c67345ae67b0e98051e80, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _HeightMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
@@ -74,7 +78,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Metalic:
-        m_Texture: {fileID: 2800000, guid: 8170d54371b15bc4aa081c3963ae7e91, type: 3}
+        m_Texture: {fileID: 2800000, guid: db69bfed881c55444b501bd80f23fd66, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:
@@ -82,7 +86,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Normal:
-        m_Texture: {fileID: 2800000, guid: 03b5a220b3e15af4583249f03321810d, type: 3}
+        m_Texture: {fileID: 2800000, guid: 8b28d4e99533cae4281298c8d1932b61, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _OcclusionMap:
@@ -98,7 +102,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Smoothness:
-        m_Texture: {fileID: 2800000, guid: 160170099d0ae5a469e1a77809f4b168, type: 3}
+        m_Texture: {fileID: 2800000, guid: c4ba856deb6cf574f895c4769917e36e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _SpecGlossMap:
@@ -138,10 +142,15 @@ Material:
     - _GlossMapScale: 1
     - _Glossiness: 0.100000024
     - _GlossyReflections: 1
+    - _HeightAmplitude: 0
+    - _HeightSteps: 0
+    - _Max_Pom_Distance: 20
     - _Metallic: 0
     - _Metallic_Slider: 1
+    - _Min_Pom_Distance: 5
     - _Mode: 0
     - _Normal_Slider: 1
+    - _Normal_Strenght: 1
     - _OcclusionStrength: 1
     - _Parallax: 0.02
     - _QueueControl: 0
@@ -162,6 +171,8 @@ Material:
     - _BaseColor: {r: 0.8352944, g: 0.7176474, b: 0.5490199, a: 1}
     - _Color: {r: 0.8352944, g: 0.7176474, b: 0.5490199, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _Offset: {r: 0, g: 0, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+    - _Tilling: {r: 1, g: 1, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
