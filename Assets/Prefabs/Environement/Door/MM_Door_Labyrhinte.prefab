@@ -64,6 +64,10 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
+    - target: {fileID: -516098083770646512, guid: ca6e26150b583f446af86e28928a39f5, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: -180880747539536488, guid: ca6e26150b583f446af86e28928a39f5, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -83,5 +87,167 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -3756473180518285571, guid: ca6e26150b583f446af86e28928a39f5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1287667012992458955}
+    - targetCorrespondingSourceObject: {fileID: -3756473180518285571, guid: ca6e26150b583f446af86e28928a39f5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7099960014346576917}
+    - targetCorrespondingSourceObject: {fileID: -516098083770646512, guid: ca6e26150b583f446af86e28928a39f5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4987588299086731262}
+    - targetCorrespondingSourceObject: {fileID: -516098083770646512, guid: ca6e26150b583f446af86e28928a39f5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5187932710958017229}
+    - targetCorrespondingSourceObject: {fileID: -516098083770646512, guid: ca6e26150b583f446af86e28928a39f5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1542707828218721535}
+    - targetCorrespondingSourceObject: {fileID: -516098083770646512, guid: ca6e26150b583f446af86e28928a39f5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3831640314448102606}
   m_SourcePrefab: {fileID: 100100000, guid: ca6e26150b583f446af86e28928a39f5, type: 3}
+--- !u!1 &6678860941895454782 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -3756473180518285571, guid: ca6e26150b583f446af86e28928a39f5, type: 3}
+  m_PrefabInstance: {fileID: 1688365149498650307}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1287667012992458955
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6678860941895454782}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.93233514, y: 3.40554, z: 0.46047276}
+  m_Center: {x: -1.2550459, y: 0.018446445, z: -1.7697585}
+--- !u!65 &7099960014346576917
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6678860941895454782}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.95924336, y: 3.40554, z: 0.46047276}
+  m_Center: {x: 1.2415864, y: 0.018446445, z: -1.7697583}
+--- !u!1 &8050242258212187859 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -516098083770646512, guid: ca6e26150b583f446af86e28928a39f5, type: 3}
+  m_PrefabInstance: {fileID: 1688365149498650307}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &4987588299086731262
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8050242258212187859}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.6270916, y: 0.1802512, z: 2.825548}
+  m_Center: {x: 0.76486146, y: -0.03339394, z: -0.026215672}
+--- !u!65 &5187932710958017229
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8050242258212187859}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.6270916, y: 0.1802512, z: 2.825548}
+  m_Center: {x: 0.76486146, y: -0.03339394, z: -0.026215672}
+--- !u!114 &1542707828218721535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8050242258212187859}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c72e2db7c8f3394c9b62869270ce534, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnClickEvent
+  onClickEvent:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 3831640314448102606}
+        m_TargetAssemblyTypeName: SimpleMover, Assembly-CSharp
+        m_MethodName: ToggleMove
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &3831640314448102606
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8050242258212187859}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92c84072e0e56584db4edd36b0c010cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SimpleMover
+  moveMode: 1
+  useStepping: 0
+  totalSteps: 10
+  slotIndex: 0
+  valueMultiplier: 100
+  onStepValueChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  targetOffset: {x: 0, y: 0, z: 0}
+  targetRotationOffset: {x: 0, y: 0, z: 90}
+  duration: 3

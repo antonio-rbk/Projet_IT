@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: M_Wrench
-  m_Shader: {fileID: -6465566751694194690, guid: 8e8bb6688ce0b674d846c70b56608439, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: 3fb76d490fe7e204eb138d0feb24f1b5, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -192,13 +192,16 @@ Material:
     - _DstBlendAlpha: 0
     - _EmissionColor: 0.72
     - _EnvironmentReflections: 1
+    - _Fresnel_scale: 5.5
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
-    - _GlowSpeed: 3.15
-    - _GlowStrength: 1.5
+    - _GlowSpeed: 3.35
+    - _GlowStrength: 83.53
     - _HeightAmplitude: 0
     - _HeightSteps: 0
+    - _Lerp_A: 0.5
+    - _Lerp_B: 0.8
     - _Max_Pom_Distance: 20
     - _Metallic: 0
     - _Metallic_Slider: 1
@@ -225,7 +228,8 @@ Material:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _NeonColor: {r: 0.8018868, g: 0.47281063, b: 0.47281063, a: 1}
+    - _Emission_color: {r: 1, g: 1, b: 1, a: 1}
+    - _NeonColor: {r: 0.85660374, g: 0.67074287, b: 0.6513421, a: 1}
     - _Normal_Multiplier: {r: 1, g: 1, b: 1, a: 1}
     - _Offset: {r: 0, g: 0, b: 0, a: 0}
     - _Remap_Scale: {r: 1, g: 0, b: 0, a: 0}
