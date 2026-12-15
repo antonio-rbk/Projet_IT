@@ -473886,7 +473886,7 @@ Transform:
   m_GameObject: {fileID: 543781249}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.35855, y: 12.69, z: 26.89}
+  m_LocalPosition: {x: -2.35855, y: 4.91, z: 26.89}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -949144,7 +949144,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 381120054339057265, guid: 3d9575564eac4b147be92c39689124dd, type: 3}
       propertyPath: m_Size.z
-      value: 0.05104026
+      value: 0.09434771
       objectReference: {fileID: 0}
     - target: {fileID: 381120054339057265, guid: 3d9575564eac4b147be92c39689124dd, type: 3}
       propertyPath: m_Center.x
@@ -949152,7 +949152,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 381120054339057265, guid: 3d9575564eac4b147be92c39689124dd, type: 3}
       propertyPath: m_Center.z
-      value: -0.9687727
+      value: -0.9904293
       objectReference: {fileID: 0}
     - target: {fileID: 479685805548411644, guid: 3d9575564eac4b147be92c39689124dd, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -949485,6 +949485,7 @@ GameObject:
   - component: {fileID: 6025937690981014361}
   - component: {fileID: 9198548890564513938}
   - component: {fileID: 4608402565348729814}
+  - component: {fileID: 9198548890564513939}
   m_Layer: 0
   m_Name: capter_arrow_lp
   m_TagString: Untagged
@@ -950015,6 +950016,28 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5208359541541243399}
   m_Mesh: {fileID: -4363967265058960740, guid: 3d16858811e45ed44996516fd5e50d6c, type: 3}
+--- !u!95 &9198548890564513939
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5208359541541243399}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f5693e4a5e9aef24f9df417081efd380, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
