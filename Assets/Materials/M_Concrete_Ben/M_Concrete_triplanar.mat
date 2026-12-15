@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: M_Concrete_triplanar
-  m_Shader: {fileID: -6465566751694194690, guid: 112e1ca49374eef4db28d0667f01746e, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: 021d7308cab51d742925f1c905d95b31, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -26,6 +26,18 @@ Material:
     m_TexEnvs:
     - _BaseMap:
         m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Base_Albedo:
+        m_Texture: {fileID: 2800000, guid: 9e5c56fd60ab09345b916fd3b96c84bf, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Base_MaskMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Base_Normal:
+        m_Texture: {fileID: 2800000, guid: 3f2cbdf981bdaf94eb2ab868dcb3e38b, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
@@ -46,6 +58,30 @@ Material:
         m_Offset: {x: 0, y: 0}
     - _EmissionMap:
         m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Layer1_Albedo:
+        m_Texture: {fileID: 2800000, guid: 5f3ea5ee61d1c4140b9c031058bf9698, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Layer1_MaskMap:
+        m_Texture: {fileID: 2800000, guid: b82b063d23ab5fd489fe52e9bd97c0b3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Layer1_Normal:
+        m_Texture: {fileID: 2800000, guid: 64c8344df42b48349ad49186399f4fe3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Layer2_Albedo:
+        m_Texture: {fileID: 2800000, guid: bce27a610d334084ab881406669d5be5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Layer2_MaskMap:
+        m_Texture: {fileID: 2800000, guid: f77528f4a3a7e814988191b6ec21fa03, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Layer2_Normal:
+        m_Texture: {fileID: 2800000, guid: 4fe02e24613f1d44c8223407c7950154, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
@@ -84,6 +120,10 @@ Material:
         m_Texture: {fileID: 2800000, guid: 9e5c56fd60ab09345b916fd3b96c84bf, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _WetnessMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -101,6 +141,23 @@ Material:
     - _AddPrecomputedVelocity: 0
     - _AlphaClip: 0
     - _AlphaToMask: 0
+    - _Base_AO_Power: 1
+    - _Base_Blend: 94.44
+    - _Base_Brightness: 1.05
+    - _Base_Brightness_B: 1
+    - _Base_HeightOffset_B: 0
+    - _Base_HeightStr_B: 1
+    - _Base_Metalic_Scale: 1
+    - _Base_MetallicScale_B: 1
+    - _Base_NormalScale_B: 1
+    - _Base_Normal_Scale: 0.95
+    - _Base_Overlay_Offset: 0
+    - _Base_Overlay_Strength: 1
+    - _Base_Saturation: 0.54
+    - _Base_Saturation_B: 1
+    - _Base_SmoothnessScale_B: 1
+    - _Base_Smoothness_Scale: 0.48
+    - _Base_Tilling: -0.16
     - _Blend: 5.15
     - _BlendModePreserveSpecular: 1
     - _BumpScale: 1
@@ -116,8 +173,54 @@ Material:
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
+    - _HeightAmplitude: 0
+    - _HeightSteps: 0
     - _Hue: 142.6
+    - _L1_AO_Power: 1
+    - _L1_Brightness: 0.02
+    - _L1_Brightness_B: 1
+    - _L1_HeightAmplitude: 0
+    - _L1_HeightOffset_B: 0
+    - _L1_HeightSteps: 0
+    - _L1_HeightStr_B: 1
+    - _L1_Metalic_Scale: 0
+    - _L1_MetallicScale_B: 1
+    - _L1_NormalScale_B: 1
+    - _L1_Normal_Scale: 1
+    - _L1_Overlay_Offset: 0
+    - _L1_Overlay_Strength: 1
+    - _L1_Saturation_B: 1
+    - _L1_SmoothnessScale_B: 1
+    - _L1_Smoothness_Scale: 1
+    - _L2_AO_Power: 1
+    - _L2_Brightness: 0.07
+    - _L2_Brightness_B: 1
+    - _L2_HeightAmplitude: 0
+    - _L2_HeightOffset_B: 0
+    - _L2_HeightSteps: 0
+    - _L2_HeightStr_B: 1
+    - _L2_Metalic_Scale: 1
+    - _L2_MetallicScale_B: 1
+    - _L2_NormalScale_B: 1
+    - _L2_Normal_Scale: 1
+    - _L2_Overlay_Offset: 0
+    - _L2_Overlay_Strength: 1
+    - _L2_Saturation_B: 1
+    - _L2_SmoothnessScale_B: 1
+    - _L2_Smoothness_Scale: 1
+    - _Layer1_Blend: 4.61
+    - _Layer1_Contrast: 1.16
+    - _Layer1_Opacity: 1.47
+    - _Layer1_Saturation: 0.59
+    - _Layer1_Tilling: 0.38
+    - _Layer2_Blend: 4.07
+    - _Layer2_Contrast: 2.32
+    - _Layer2_Opacity: 1.55
+    - _Layer2_Saturation: 0.55
+    - _Layer2_Tilling: 0.34
+    - _Max_POM_Distance: 20
     - _Metallic: 0
+    - _Min_POM_Distance: 5
     - _OcclusionStrength: 1
     - _Parallax: 0.005
     - _QueueControl: 0
@@ -132,18 +235,31 @@ Material:
     - _SrcBlendAlpha: 1
     - _Strength: 1.44
     - _Surface: 0
+    - _Wet_AO_Power: 0.5
+    - _Wet_Metallic: 0
+    - _Wet_Opacity: 1
+    - _Wet_Smoothness: 0.95
     - _WorkflowMode: 1
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1
     - _tilling_tri: -0.1
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Base_Tint: {r: 1, g: 1, b: 1, a: 1}
+    - _Base_Tint_B: {r: 1, g: 1, b: 1, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _L1_Tint_B: {r: 1, g: 1, b: 1, a: 1}
+    - _L2_Tint_B: {r: 1, g: 1, b: 1, a: 1}
+    - _Layer1_Tint: {r: 1, g: 1, b: 1, a: 1}
+    - _Layer2_Tint: {r: 1, g: 1, b: 1, a: 1}
     - _Multiply_normal: {r: 1, g: 1, b: 1, a: 1}
     - _Offset: {r: 1.12, g: 3.19, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
     - _Tilling: {r: -21.62, g: 24, b: 0, a: 0}
+    - _Wet_Color: {r: 0.29245278, g: 0.29245278, b: 0.29245278, a: 1}
+    - _WetnessOffset: {r: 0, g: 0, b: 0, a: 0}
+    - _WetnessTiling: {r: 1, g: 1, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &4481097160653833000
