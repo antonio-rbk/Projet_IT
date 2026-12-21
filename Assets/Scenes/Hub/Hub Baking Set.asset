@@ -20,7 +20,7 @@ MonoBehaviour:
       bakeScene: 1
       bounds:
         m_Center: {x: 0, y: 0, z: 0}
-        m_Extent: {x: 135, y: 135, z: 135}
+        m_Extent: {x: 162, y: 81, z: 162}
   singleSceneMode: 1
   dialogNoProbeVolumeInSetShown: 0
   settings:
@@ -46,15 +46,15 @@ MonoBehaviour:
   m_LightingScenarios:
   - Default
   cellDescs:
-    m_Keys: 030000000c000000040000000d000000
+    m_Keys: 15000000240000001600000025000000
     m_Values:
     - position: {x: -1, y: 0, z: -1}
-      index: 3
-      probeCount: 4736
+      index: 21
+      probeCount: 12672
       minSubdiv: 0
       indexChunkCount: 5
-      shChunkCount: 1
-      bricksCount: 74
+      shChunkCount: 2
+      bricksCount: 198
       indirectionEntryInfo:
       - positionInBricks: {x: -9, y: 0, z: -9}
         minSubdiv: 0
@@ -63,12 +63,12 @@ MonoBehaviour:
         hasMinMax: 1
         hasOnlyBiggerBricks: 0
     - position: {x: -1, y: 0, z: 0}
-      index: 12
-      probeCount: 3264
+      index: 36
+      probeCount: 8256
       minSubdiv: 0
       indexChunkCount: 5
-      shChunkCount: 1
-      bricksCount: 51
+      shChunkCount: 2
+      bricksCount: 129
       indirectionEntryInfo:
       - positionInBricks: {x: -9, y: 0, z: 0}
         minSubdiv: 0
@@ -77,12 +77,12 @@ MonoBehaviour:
         hasMinMax: 1
         hasOnlyBiggerBricks: 0
     - position: {x: 0, y: 0, z: -1}
-      index: 4
-      probeCount: 2880
+      index: 22
+      probeCount: 6976
       minSubdiv: 0
       indexChunkCount: 5
       shChunkCount: 1
-      bricksCount: 45
+      bricksCount: 109
       indirectionEntryInfo:
       - positionInBricks: {x: 0, y: 0, z: -9}
         minSubdiv: 0
@@ -91,12 +91,12 @@ MonoBehaviour:
         hasMinMax: 1
         hasOnlyBiggerBricks: 0
     - position: {x: 0, y: 0, z: 0}
-      index: 13
-      probeCount: 2816
+      index: 37
+      probeCount: 6784
       minSubdiv: 0
       indexChunkCount: 5
       shChunkCount: 1
-      bricksCount: 44
+      bricksCount: 106
       indirectionEntryInfo:
       - positionInBricks: {x: 0, y: 0, z: 0}
         minSubdiv: 0
@@ -106,71 +106,71 @@ MonoBehaviour:
         hasOnlyBiggerBricks: 0
   m_SerializedPerSceneCellList:
   - sceneGUID: 4b08d83c78a411641bc332f86454bd24
-    cellList: 030000000c000000040000000d000000
+    cellList: 15000000240000001600000025000000
   cellSharedDataAsset:
     m_AssetGUID: 3b393d2ec7d102944a2d625f734a8da1
     m_StreamableAssetPath: APVStreamingAssets\63de9ede52baaec4580fc66792467f0d\3b393d2ec7d102944a2d625f734a8da1.bytes
     m_ElementSize: 8192
     m_StreamableCellDescs:
-      m_Keys: 030000000c000000040000000d000000
+      m_Keys: 15000000240000001600000025000000
       m_Values:
       - offset: 0
-        elementCount: 1
-      - offset: 8192
-        elementCount: 1
+        elementCount: 2
       - offset: 16384
+        elementCount: 2
+      - offset: 32768
         elementCount: 1
-      - offset: 24576
+      - offset: 40960
         elementCount: 1
-    m_Asset: {fileID: 4900000, guid: 3b393d2ec7d102944a2d625f734a8da1, type: 3}
+    m_Asset: {fileID: 0}
   scenarios:
     m_Keys:
     - Default
     m_Values:
-    - sceneHash: -1352593122
+    - sceneHash: -862228565
       cellDataAsset:
         m_AssetGUID: 2826d77a7f3f0bd40993dac3a48bbca8
         m_StreamableAssetPath: APVStreamingAssets\63de9ede52baaec4580fc66792467f0d\2826d77a7f3f0bd40993dac3a48bbca8.bytes
         m_ElementSize: 131072
         m_StreamableCellDescs:
-          m_Keys: 030000000c000000040000000d000000
+          m_Keys: 15000000240000001600000025000000
           m_Values:
           - offset: 0
-            elementCount: 1
-          - offset: 131072
-            elementCount: 1
+            elementCount: 2
           - offset: 262144
+            elementCount: 2
+          - offset: 524288
             elementCount: 1
-          - offset: 393216
+          - offset: 655360
             elementCount: 1
-        m_Asset: {fileID: 4900000, guid: 2826d77a7f3f0bd40993dac3a48bbca8, type: 3}
+        m_Asset: {fileID: 0}
       cellOptionalDataAsset:
         m_AssetGUID: 8272b767ad255b9479e157882c415cd6
         m_StreamableAssetPath: APVStreamingAssets\63de9ede52baaec4580fc66792467f0d\8272b767ad255b9479e157882c415cd6.bytes
         m_ElementSize: 131072
         m_StreamableCellDescs:
-          m_Keys: 030000000c000000040000000d000000
+          m_Keys: 15000000240000001600000025000000
           m_Values:
           - offset: 0
-            elementCount: 1
-          - offset: 131072
-            elementCount: 1
+            elementCount: 2
           - offset: 262144
+            elementCount: 2
+          - offset: 524288
             elementCount: 1
-          - offset: 393216
+          - offset: 655360
             elementCount: 1
-        m_Asset: {fileID: 4900000, guid: 8272b767ad255b9479e157882c415cd6, type: 3}
+        m_Asset: {fileID: 0}
       cellProbeOcclusionDataAsset:
-        m_AssetGUID: 
-        m_StreamableAssetPath: APVStreamingAssets\63de9ede52baaec4580fc66792467f0d\.bytes
+        m_AssetGUID: cba6fdb4c3040d74ea35e48375e8e92a
+        m_StreamableAssetPath: APVStreamingAssets\63de9ede52baaec4580fc66792467f0d\cba6fdb4c3040d74ea35e48375e8e92a.bytes
         m_ElementSize: 0
         m_StreamableCellDescs:
-          m_Keys: 030000000c000000040000000d000000
+          m_Keys: 15000000240000001600000025000000
           m_Values:
           - offset: 0
-            elementCount: 1
+            elementCount: 2
           - offset: 0
-            elementCount: 1
+            elementCount: 2
           - offset: 0
             elementCount: 1
           - offset: 0
@@ -181,41 +181,41 @@ MonoBehaviour:
     m_StreamableAssetPath: APVStreamingAssets\63de9ede52baaec4580fc66792467f0d\eec91c356322aef4db92f0457884f72c.bytes
     m_ElementSize: 16
     m_StreamableCellDescs:
-      m_Keys: 030000000c000000040000000d000000
+      m_Keys: 15000000240000001600000025000000
       m_Values:
       - offset: 0
-        elementCount: 74
-      - offset: 1184
-        elementCount: 51
-      - offset: 2000
-        elementCount: 45
-      - offset: 2720
-        elementCount: 44
-    m_Asset: {fileID: 4900000, guid: eec91c356322aef4db92f0457884f72c, type: 3}
+        elementCount: 198
+      - offset: 3168
+        elementCount: 129
+      - offset: 5232
+        elementCount: 109
+      - offset: 6976
+        elementCount: 106
+    m_Asset: {fileID: 0}
   cellSupportDataAsset:
     m_AssetGUID: a4052d2aa0097404e87ffcf65478096e
     m_StreamableAssetPath: APVStreamingAssets\63de9ede52baaec4580fc66792467f0d\a4052d2aa0097404e87ffcf65478096e.bytes
     m_ElementSize: 262144
     m_StreamableCellDescs:
-      m_Keys: 030000000c000000040000000d000000
+      m_Keys: 15000000240000001600000025000000
       m_Values:
       - offset: 0
-        elementCount: 1
-      - offset: 262144
-        elementCount: 1
+        elementCount: 2
       - offset: 524288
+        elementCount: 2
+      - offset: 1048576
         elementCount: 1
-      - offset: 786432
+      - offset: 1310720
         elementCount: 1
-    m_Asset: {fileID: 4900000, guid: a4052d2aa0097404e87ffcf65478096e, type: 3}
+    m_Asset: {fileID: 0}
   chunkSizeInBricks: 128
-  maxCellPosition: {x: 1, y: 1, z: 1}
-  minCellPosition: {x: -1, y: -1, z: -1}
+  maxCellPosition: {x: 2, y: 1, z: 2}
+  minCellPosition: {x: -2, y: -1, z: -2}
   globalBounds:
     m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 135, y: 135, z: 135}
+    m_Extent: {x: 162, y: 81, z: 162}
   bakedSimplificationLevels: 2
-  bakedMinDistanceBetweenProbes: 5
+  bakedMinDistanceBetweenProbes: 3
   bakedProbeOcclusion: 0
   bakedSkyOcclusionValue: 0
   bakedSkyShadingDirectionValue: 0
@@ -226,7 +226,7 @@ MonoBehaviour:
     y: 0
     z: 0
     w: 0
-  maxSHChunkCount: 1
+  maxSHChunkCount: 2
   L0ChunkSize: 65536
   L1ChunkSize: 32768
   L2TextureChunkSize: 32768
@@ -246,7 +246,7 @@ MonoBehaviour:
   freezePlacement: 0
   probeOffset: {x: 0, y: 0, z: 0}
   simplificationLevels: 2
-  minDistanceBetweenProbes: 5
+  minDistanceBetweenProbes: 3
   renderersLayerMask:
     serializedVersion: 2
     m_Bits: 4294967295

@@ -7,7 +7,7 @@ public class PersistentCoreManager : MonoBehaviour
     private const string CORE_PREFAB_PATH = "[CORE]";
 
     // Noms exacts des scènes où le [CORE] ne doit PAS être chargé
-    private static readonly string[] EXCLUDED_SCENES = { "Menu", "MainMenu", "Intro" };
+    private static readonly string[] EXCLUDED_SCENES = { "Menu", "MainMenu", "Intro", "Outro", "DeathScene"};
 
     public static PersistentCoreManager Instance { get; private set; }
 
